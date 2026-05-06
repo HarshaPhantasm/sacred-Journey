@@ -1,0 +1,188 @@
+After login URL: http://31.97.61.59:7004/auth/login
+Product href: /product/euphoria-mushroom-candy-flips?v=3959
+Product page URL: http://31.97.61.59:7004/product/euphoria-mushroom-candy-flips?v=3959
+Add to Cart not visible — continuing to cart
+Cart URL: http://31.97.61.59:7004/cart
+Qty input not visible, skipping
+Checkout button not found — navigating directly
+Checkout URL: http://31.97.61.59:7004/checkout
+Debug Info (after 5s): {
+  "inputs": [
+    {
+      "id": "",
+      "name": "",
+      "placeholder": "Type keywords here",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_first_name",
+      "placeholder": "Enter First Name",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_last_name",
+      "placeholder": "Enter Last Name",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_email",
+      "placeholder": "Email",
+      "type": "email"
+    },
+    {
+      "id": "",
+      "name": "shipping_phone",
+      "placeholder": "Enter Phone Number",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_address_1",
+      "placeholder": "Start typing your address...",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_address_2",
+      "placeholder": "Enter Address Line 2 (Optional)",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_city",
+      "placeholder": "Enter City",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_state",
+      "placeholder": "Enter State",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "shipping_postcode",
+      "placeholder": "Enter Pincode",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "",
+      "placeholder": "Enter Country",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "",
+      "placeholder": "",
+      "type": "checkbox"
+    },
+    {
+      "id": "",
+      "name": "billing_first_name",
+      "placeholder": "Enter First Name",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "billing_last_name",
+      "placeholder": "Enter Last Name",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "billing_email",
+      "placeholder": "Email",
+      "type": "email"
+    },
+    {
+      "id": "",
+      "name": "billing_phone",
+      "placeholder": "Enter Phone Number",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "billing_address_1",
+      "placeholder": "Start typing your address...",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "billing_address_2",
+      "placeholder": "Enter Address Line 2 (Optional)",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "billing_city",
+      "placeholder": "Enter City",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "billing_state",
+      "placeholder": "Enter City",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "billing_postcode",
+      "placeholder": "Enter Pincode",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "",
+      "placeholder": "Enter Country",
+      "type": "text"
+    },
+    {
+      "id": "",
+      "name": "variant",
+      "placeholder": "",
+      "type": "hidden"
+    },
+    {
+      "id": "",
+      "name": "amount",
+      "placeholder": "",
+      "type": "hidden"
+    },
+    {
+      "id": "ageverificationCheck",
+      "name": "",
+      "placeholder": "",
+      "type": "checkbox"
+    },
+    {
+      "id": "promotionSubscribed",
+      "name": "",
+      "placeholder": "",
+      "type": "checkbox"
+    },
+    {
+      "id": "",
+      "name": "",
+      "placeholder": "Discount Code or Gift Card",
+      "type": "text"
+    }
+  ],
+  "iframes": [
+    "https://secure.nmi.com/token/inline.php?tokenizationKey=64w7M3-JfN2Sw-tVv5rB-A3XbgC&cartCorrelationId=&token=ASVYr6pU-5FT2rJ-4yd7mZ-spmNsBh7gNqs&elementId=ccnumber&title=&placeholder=Card%20Number&enableCardBrandPreviews=false",
+    "https://secure.nmi.com/token/inline.php?tokenizationKey=64w7M3-JfN2Sw-tVv5rB-A3XbgC&cartCorrelationId=&token=ASVYr6pU-5FT2rJ-4yd7mZ-spmNsBh7gNqs&elementId=ccexp&title=&placeholder=MM%20%2F%20YY",
+    "https://secure.nmi.com/token/inline.php?tokenizationKey=64w7M3-JfN2Sw-tVv5rB-A3XbgC&cartCorrelationId=&token=ASVYr6pU-5FT2rJ-4yd7mZ-spmNsBh7gNqs&elementId=cvv&title=&placeholder=CVV&cvvDisplay=required"
+  ]
+}
+Filling NMI payment iframes...
+Card number filled: 4111111111111111
+Expiry filled: 10/29
+CVV filled: 999
+Age verification checked
+Terms & Conditions checked
+Pay Now visible — clicking...
+Post-payment URL: http://31.97.61.59:7004/checkout
+Cart/Checkout test completed.

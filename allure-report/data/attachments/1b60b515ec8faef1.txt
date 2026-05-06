@@ -1,0 +1,57 @@
+--- Checking Footer Links ---
+Verified Footer Link: Privacy Policy
+Verified Footer Link: Terms and Conditions
+Verified Footer Link: FAQ
+Verified Footer Link: Legal Disclaimer
+Verified Footer Link: Refund Policy
+Verified Footer Link: Shipping Policy
+Verified Footer Link: Subscription & Cancellation Policy
+Verified Social Icon: facebook
+Verified Social Icon: whatsapp
+Verified Social Icon: instagram
+--- Copyright Information ---
+Copyright Line Found: © 2026 Sacred Journey All Rights Reserved.
+Copyright year 2026 verified.
+--- Starting Sequential Product Carousel Validation ---
+
+--- Validating Product 1/5: Euphoria Candy Flip Gummies ---
+Current active slide does not match Euphoria Candy Flip Gummies. Advancing...
+Current active slide does not match Euphoria Candy Flip Gummies. Advancing...
+Current active slide does not match Euphoria Candy Flip Gummies. Advancing...
+Current active slide does not match Euphoria Candy Flip Gummies. Advancing...
+Found active slide for: Euphoria Candy Flip Gummies
+Clicking active slide for: Euphoria Candy Flip Gummies
+Successfully redirected to: http://31.97.61.59:7004/shop?category=euphoria
+Navigating back to Home page...
+
+--- Validating Product 2/5: Sacred Journey Mushroom Chocolate Bars ---
+Found active slide for: Sacred Journey Mushroom Chocolate Bars
+Clicking active slide for: Sacred Journey Mushroom Chocolate Bars
+Successfully redirected to: http://31.97.61.59:7004/shop?category=chocolate-bar
+Navigating back to Home page...
+
+--- Validating Product 3/5: Sacred Journey X Hippy Flips ---
+Current active slide does not match Sacred Journey X Hippy Flips. Advancing...
+Found active slide for: Sacred Journey X Hippy Flips
+Clicking active slide for: Sacred Journey X Hippy Flips
+Successfully redirected to: http://31.97.61.59:7004/shop?category=tablets
+Navigating back to Home page...
+
+--- Validating Product 4/5: Sacred Journey Mushroom Gummies ---
+Current active slide does not match Sacred Journey Mushroom Gummies. Advancing...
+Current active slide does not match Sacred Journey Mushroom Gummies. Advancing...
+Found active slide for: Sacred Journey Mushroom Gummies
+Clicking active slide for: Sacred Journey Mushroom Gummies
+Successfully redirected to: http://31.97.61.59:7004/shop?category=gummies
+Navigating back to Home page...
+
+--- Validating Product 5/5: Carpe Diem Chocolate Bars ---
+Current active slide does not match Carpe Diem Chocolate Bars. Advancing...
+Current active slide does not match Carpe Diem Chocolate Bars. Advancing...
+Current active slide does not match Carpe Diem Chocolate Bars. Advancing...
+Found active slide for: Carpe Diem Chocolate Bars
+Clicking active slide for: Carpe Diem Chocolate Bars
+Successfully redirected to: http://31.97.61.59:7004/shop?category=carpe-diem
+Navigating back to Home page...
+
+--- Sequential Product Carousel Validation Completed ---

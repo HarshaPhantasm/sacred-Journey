@@ -1,0 +1,17 @@
+Checking category: Product
+Found 5 questions in Product
+  Processing question 1: Are these products legal and do they contain Psilocybin?
+  Processing question 2: How potent are these gummies?
+  Processing question 3: How potent are these chocolates?
+  Processing question 4: Are these products addictive?
+  Processing question 5: Can these products be shipped to my state?
+Checking category: Orders & Returns
+Found 4 questions in Orders & Returns
+  Processing question 1: How do I place an order?
+  Processing question 2: Do I need an account to place an order?
+  Processing question 3: How do I track my order?
+  Processing question 4: Can I return or exchange my order?
+Checking category: Payment
+Found 2 questions in Payment
+  Processing question 1: What payment methods do you accept?
+  Processing question 2: Is shopping on your site secure?

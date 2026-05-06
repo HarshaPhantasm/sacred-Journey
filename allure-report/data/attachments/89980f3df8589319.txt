@@ -1,0 +1,233 @@
+BROWSER: isCartOpen false
+BROWSER: Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled and not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters
+BROWSER: Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled and not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters
+BROWSER: Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled and not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled and not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters
+BROWSER: Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled and not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters
+BROWSER: Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled and not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+Navigating to Shop...
+BROWSER: isCartOpen false
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+Clicking first product...
+BROWSER: ✅ Flavor Title for Product 3959: {original_excerpt: Flavor: Strawberry Kiwi, cleaned_flavor: Strawberry Kiwi, showing_as_title: Strawberry Kiwi}
+BROWSER: ✅ Flavor Title for Product 3876: {original_excerpt: flavor: Belgian Chocolate Toffee, cleaned_flavor: Belgian Chocolate Toffee, showing_as_title: Belgian Chocolate Toffee}
+BROWSER: ✅ Flavor Title for Product 3877: {original_excerpt: flavor: Belgian Chocolate Butterfingers, cleaned_flavor: Belgian Chocolate Butterfingers, showing_as_title: Belgian Chocolate Butterfingers}
+BROWSER: ✅ Flavor Title for Product 3878: {original_excerpt: flavor: Cookies n Cream, cleaned_flavor: Cookies n Cream, showing_as_title: Cookies n Cream}
+BROWSER: ✅ Flavor Title for Product 3879: {original_excerpt: flavor: Dark Chocolate Espresso, cleaned_flavor: Dark Chocolate Espresso, showing_as_title: Dark Chocolate Espresso}
+BROWSER: ✅ Flavor Title for Product 3858: {original_excerpt: Flavor: Cotton Candy Crush, cleaned_flavor: Cotton Candy Crush, showing_as_title: Cotton Candy Crush}
+BROWSER: ✅ Flavor Title for Product 3851: {original_excerpt: Flavor: Green Apple Burst, cleaned_flavor: Green Apple Burst, showing_as_title: Green Apple Burst}
+BROWSER: ✅ Flavor Title for Product 3852: {original_excerpt: Flavor: Mango Pineapple Wave, cleaned_flavor: Mango Pineapple Wave, showing_as_title: Mango Pineapple Wave}
+BROWSER: ✅ Flavor Title for Product 3853: {original_excerpt: Flavor: Tropical Shockwave, cleaned_flavor: Tropical Shockwave, showing_as_title: Tropical Shockwave}
+BROWSER: ✅ Flavor Title for Product 3854: {original_excerpt: Flavor: Power Packed Grape, cleaned_flavor: Power Packed Grape, showing_as_title: Power Packed Grape}
+BROWSER: ✅ Flavor Title for Product 3855: {original_excerpt: Flavor: Citrus Trip, cleaned_flavor: Citrus Trip, showing_as_title: Citrus Trip}
+BROWSER: ✅ Flavor Title for Product 3856: {original_excerpt: Flavor: Electric Blue Raspberry, cleaned_flavor: Electric Blue Raspberry, showing_as_title: Electric Blue Raspberry}
+BROWSER: ✅ Flavor Title for Product 3959: {original_excerpt: Flavor: Strawberry Kiwi, cleaned_flavor: Strawberry Kiwi, showing_as_title: Strawberry Kiwi}
+BROWSER: ✅ Flavor Title for Product 3876: {original_excerpt: flavor: Belgian Chocolate Toffee, cleaned_flavor: Belgian Chocolate Toffee, showing_as_title: Belgian Chocolate Toffee}
+BROWSER: ✅ Flavor Title for Product 3877: {original_excerpt: flavor: Belgian Chocolate Butterfingers, cleaned_flavor: Belgian Chocolate Butterfingers, showing_as_title: Belgian Chocolate Butterfingers}
+BROWSER: ✅ Flavor Title for Product 3878: {original_excerpt: flavor: Cookies n Cream, cleaned_flavor: Cookies n Cream, showing_as_title: Cookies n Cream}
+BROWSER: ✅ Flavor Title for Product 3879: {original_excerpt: flavor: Dark Chocolate Espresso, cleaned_flavor: Dark Chocolate Espresso, showing_as_title: Dark Chocolate Espresso}
+BROWSER: ✅ Flavor Title for Product 3858: {original_excerpt: Flavor: Cotton Candy Crush, cleaned_flavor: Cotton Candy Crush, showing_as_title: Cotton Candy Crush}
+BROWSER: ✅ Flavor Title for Product 3851: {original_excerpt: Flavor: Green Apple Burst, cleaned_flavor: Green Apple Burst, showing_as_title: Green Apple Burst}
+BROWSER: ✅ Flavor Title for Product 3852: {original_excerpt: Flavor: Mango Pineapple Wave, cleaned_flavor: Mango Pineapple Wave, showing_as_title: Mango Pineapple Wave}
+BROWSER: ✅ Flavor Title for Product 3853: {original_excerpt: Flavor: Tropical Shockwave, cleaned_flavor: Tropical Shockwave, showing_as_title: Tropical Shockwave}
+BROWSER: ✅ Flavor Title for Product 3854: {original_excerpt: Flavor: Power Packed Grape, cleaned_flavor: Power Packed Grape, showing_as_title: Power Packed Grape}
+BROWSER: ✅ Flavor Title for Product 3855: {original_excerpt: Flavor: Citrus Trip, cleaned_flavor: Citrus Trip, showing_as_title: Citrus Trip}
+BROWSER: ✅ Flavor Title for Product 3856: {original_excerpt: Flavor: Electric Blue Raspberry, cleaned_flavor: Electric Blue Raspberry, showing_as_title: Electric Blue Raspberry}
+BROWSER: ✅ Flavor Title for Product 3959: {original_excerpt: Flavor: Strawberry Kiwi, cleaned_flavor: Strawberry Kiwi, showing_as_title: Strawberry Kiwi}
+BROWSER: ✅ Flavor Title for Product 3876: {original_excerpt: flavor: Belgian Chocolate Toffee, cleaned_flavor: Belgian Chocolate Toffee, showing_as_title: Belgian Chocolate Toffee}
+BROWSER: ✅ Flavor Title for Product 3877: {original_excerpt: flavor: Belgian Chocolate Butterfingers, cleaned_flavor: Belgian Chocolate Butterfingers, showing_as_title: Belgian Chocolate Butterfingers}
+BROWSER: ✅ Flavor Title for Product 3878: {original_excerpt: flavor: Cookies n Cream, cleaned_flavor: Cookies n Cream, showing_as_title: Cookies n Cream}
+BROWSER: ✅ Flavor Title for Product 3879: {original_excerpt: flavor: Dark Chocolate Espresso, cleaned_flavor: Dark Chocolate Espresso, showing_as_title: Dark Chocolate Espresso}
+BROWSER: ✅ Flavor Title for Product 3858: {original_excerpt: Flavor: Cotton Candy Crush, cleaned_flavor: Cotton Candy Crush, showing_as_title: Cotton Candy Crush}
+BROWSER: ✅ Flavor Title for Product 3851: {original_excerpt: Flavor: Green Apple Burst, cleaned_flavor: Green Apple Burst, showing_as_title: Green Apple Burst}
+BROWSER: ✅ Flavor Title for Product 3852: {original_excerpt: Flavor: Mango Pineapple Wave, cleaned_flavor: Mango Pineapple Wave, showing_as_title: Mango Pineapple Wave}
+BROWSER: ✅ Flavor Title for Product 3853: {original_excerpt: Flavor: Tropical Shockwave, cleaned_flavor: Tropical Shockwave, showing_as_title: Tropical Shockwave}
+BROWSER: ✅ Flavor Title for Product 3854: {original_excerpt: Flavor: Power Packed Grape, cleaned_flavor: Power Packed Grape, showing_as_title: Power Packed Grape}
+BROWSER: ✅ Flavor Title for Product 3855: {original_excerpt: Flavor: Citrus Trip, cleaned_flavor: Citrus Trip, showing_as_title: Citrus Trip}
+BROWSER: ✅ Flavor Title for Product 3856: {original_excerpt: Flavor: Electric Blue Raspberry, cleaned_flavor: Electric Blue Raspberry, showing_as_title: Electric Blue Raspberry}
+BROWSER: ✅ Flavor Title for Product 3959: {original_excerpt: Flavor: Strawberry Kiwi, cleaned_flavor: Strawberry Kiwi, showing_as_title: Strawberry Kiwi}
+BROWSER: ✅ Flavor Title for Product 3876: {original_excerpt: flavor: Belgian Chocolate Toffee, cleaned_flavor: Belgian Chocolate Toffee, showing_as_title: Belgian Chocolate Toffee}
+BROWSER: ✅ Flavor Title for Product 3877: {original_excerpt: flavor: Belgian Chocolate Butterfingers, cleaned_flavor: Belgian Chocolate Butterfingers, showing_as_title: Belgian Chocolate Butterfingers}
+BROWSER: ✅ Flavor Title for Product 3878: {original_excerpt: flavor: Cookies n Cream, cleaned_flavor: Cookies n Cream, showing_as_title: Cookies n Cream}
+BROWSER: ✅ Flavor Title for Product 3879: {original_excerpt: flavor: Dark Chocolate Espresso, cleaned_flavor: Dark Chocolate Espresso, showing_as_title: Dark Chocolate Espresso}
+BROWSER: ✅ Flavor Title for Product 3858: {original_excerpt: Flavor: Cotton Candy Crush, cleaned_flavor: Cotton Candy Crush, showing_as_title: Cotton Candy Crush}
+BROWSER: ✅ Flavor Title for Product 3851: {original_excerpt: Flavor: Green Apple Burst, cleaned_flavor: Green Apple Burst, showing_as_title: Green Apple Burst}
+BROWSER: ✅ Flavor Title for Product 3852: {original_excerpt: Flavor: Mango Pineapple Wave, cleaned_flavor: Mango Pineapple Wave, showing_as_title: Mango Pineapple Wave}
+BROWSER: ✅ Flavor Title for Product 3853: {original_excerpt: Flavor: Tropical Shockwave, cleaned_flavor: Tropical Shockwave, showing_as_title: Tropical Shockwave}
+BROWSER: ✅ Flavor Title for Product 3854: {original_excerpt: Flavor: Power Packed Grape, cleaned_flavor: Power Packed Grape, showing_as_title: Power Packed Grape}
+BROWSER: ✅ Flavor Title for Product 3855: {original_excerpt: Flavor: Citrus Trip, cleaned_flavor: Citrus Trip, showing_as_title: Citrus Trip}
+BROWSER: ✅ Flavor Title for Product 3856: {original_excerpt: Flavor: Electric Blue Raspberry, cleaned_flavor: Electric Blue Raspberry, showing_as_title: Electric Blue Raspberry}
+BROWSER: ✅ Flavor Title for Product 3959: {original_excerpt: Flavor: Strawberry Kiwi, cleaned_flavor: Strawberry Kiwi, showing_as_title: Strawberry Kiwi}
+BROWSER: ✅ Flavor Title for Product 3876: {original_excerpt: flavor: Belgian Chocolate Toffee, cleaned_flavor: Belgian Chocolate Toffee, showing_as_title: Belgian Chocolate Toffee}
+BROWSER: ✅ Flavor Title for Product 3877: {original_excerpt: flavor: Belgian Chocolate Butterfingers, cleaned_flavor: Belgian Chocolate Butterfingers, showing_as_title: Belgian Chocolate Butterfingers}
+BROWSER: ✅ Flavor Title for Product 3878: {original_excerpt: flavor: Cookies n Cream, cleaned_flavor: Cookies n Cream, showing_as_title: Cookies n Cream}
+BROWSER: ✅ Flavor Title for Product 3879: {original_excerpt: flavor: Dark Chocolate Espresso, cleaned_flavor: Dark Chocolate Espresso, showing_as_title: Dark Chocolate Espresso}
+BROWSER: ✅ Flavor Title for Product 3858: {original_excerpt: Flavor: Cotton Candy Crush, cleaned_flavor: Cotton Candy Crush, showing_as_title: Cotton Candy Crush}
+BROWSER: ✅ Flavor Title for Product 3851: {original_excerpt: Flavor: Green Apple Burst, cleaned_flavor: Green Apple Burst, showing_as_title: Green Apple Burst}
+BROWSER: ✅ Flavor Title for Product 3852: {original_excerpt: Flavor: Mango Pineapple Wave, cleaned_flavor: Mango Pineapple Wave, showing_as_title: Mango Pineapple Wave}
+BROWSER: ✅ Flavor Title for Product 3853: {original_excerpt: Flavor: Tropical Shockwave, cleaned_flavor: Tropical Shockwave, showing_as_title: Tropical Shockwave}
+BROWSER: ✅ Flavor Title for Product 3854: {original_excerpt: Flavor: Power Packed Grape, cleaned_flavor: Power Packed Grape, showing_as_title: Power Packed Grape}
+BROWSER: ✅ Flavor Title for Product 3855: {original_excerpt: Flavor: Citrus Trip, cleaned_flavor: Citrus Trip, showing_as_title: Citrus Trip}
+BROWSER: ✅ Flavor Title for Product 3856: {original_excerpt: Flavor: Electric Blue Raspberry, cleaned_flavor: Electric Blue Raspberry, showing_as_title: Electric Blue Raspberry}
+BROWSER: ✅ Flavor Title for Product 3959: {original_excerpt: Flavor: Strawberry Kiwi, cleaned_flavor: Strawberry Kiwi, showing_as_title: Strawberry Kiwi}
+BROWSER: ✅ Flavor Title for Product 3876: {original_excerpt: flavor: Belgian Chocolate Toffee, cleaned_flavor: Belgian Chocolate Toffee, showing_as_title: Belgian Chocolate Toffee}
+BROWSER: ✅ Flavor Title for Product 3877: {original_excerpt: flavor: Belgian Chocolate Butterfingers, cleaned_flavor: Belgian Chocolate Butterfingers, showing_as_title: Belgian Chocolate Butterfingers}
+BROWSER: ✅ Flavor Title for Product 3878: {original_excerpt: flavor: Cookies n Cream, cleaned_flavor: Cookies n Cream, showing_as_title: Cookies n Cream}
+BROWSER: ✅ Flavor Title for Product 3879: {original_excerpt: flavor: Dark Chocolate Espresso, cleaned_flavor: Dark Chocolate Espresso, showing_as_title: Dark Chocolate Espresso}
+BROWSER: ✅ Flavor Title for Product 3858: {original_excerpt: Flavor: Cotton Candy Crush, cleaned_flavor: Cotton Candy Crush, showing_as_title: Cotton Candy Crush}
+BROWSER: ✅ Flavor Title for Product 3851: {original_excerpt: Flavor: Green Apple Burst, cleaned_flavor: Green Apple Burst, showing_as_title: Green Apple Burst}
+BROWSER: ✅ Flavor Title for Product 3852: {original_excerpt: Flavor: Mango Pineapple Wave, cleaned_flavor: Mango Pineapple Wave, showing_as_title: Mango Pineapple Wave}
+BROWSER: ✅ Flavor Title for Product 3853: {original_excerpt: Flavor: Tropical Shockwave, cleaned_flavor: Tropical Shockwave, showing_as_title: Tropical Shockwave}
+BROWSER: ✅ Flavor Title for Product 3854: {original_excerpt: Flavor: Power Packed Grape, cleaned_flavor: Power Packed Grape, showing_as_title: Power Packed Grape}
+BROWSER: ✅ Flavor Title for Product 3855: {original_excerpt: Flavor: Citrus Trip, cleaned_flavor: Citrus Trip, showing_as_title: Citrus Trip}
+BROWSER: ✅ Flavor Title for Product 3856: {original_excerpt: Flavor: Electric Blue Raspberry, cleaned_flavor: Electric Blue Raspberry, showing_as_title: Electric Blue Raspberry}
+BROWSER: isCartOpen false
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+Clicking Add To Cart...
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: Deserialized Lab Report: [Object, Object, Object, Object, Object, Object, Object, Object]
+BROWSER: Lab Report URLs: [https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-strawberry-kiwi.pdf, https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-pineapple-mango.pdf, https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-orange-sherbet.pdf, https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-black-cherry.pdf, https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-blueberry-limeade.pdf, https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-blue-raspberry.pdf, https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-rainbow-slushy.pdf, https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-pink-lemonade.pdf]
+BROWSER: Mapped Lab Reports to Variants: {3503: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-pineapple-mango.pdf, 3504: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-orange-sherbet.pdf, 3505: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-black-cherry.pdf, 3506: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-blueberry-limeade.pdf, 3507: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-blue-raspberry.pdf, 3508: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-rainbow-slushy.pdf, 3509: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-pink-lemonade.pdf, 3959: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-strawberry-kiwi.pdf}
+BROWSER: Setting initial PDF URL: https://sacredstudiosinc.com/wp-content/uploads/2025/10/euphoria-strawberry-kiwi.pdf for variant: 3959
+BROWSER: isCartOpen true
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+Navigating to Checkout...
+BROWSER: isCartOpen false
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems []
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: As of March 1st, 2025, google.maps.places.Autocomplete is not available to new customers. Please use google.maps.places.PlaceAutocompleteElement instead. At this time, google.maps.places.Autocomplete is not scheduled to be discontinued, but google.maps.places.PlaceAutocompleteElement is recommended over google.maps.places.Autocomplete. While google.maps.places.Autocomplete will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.Autocomplete will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+BROWSER: As of March 1st, 2025, google.maps.places.Autocomplete is not available to new customers. Please use google.maps.places.PlaceAutocompleteElement instead. At this time, google.maps.places.Autocomplete is not scheduled to be discontinued, but google.maps.places.PlaceAutocompleteElement is recommended over google.maps.places.Autocomplete. While google.maps.places.Autocomplete will continue to receive bug fixes for any major regressions, existing bugs in google.maps.places.Autocomplete will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details and https://developers.google.com/maps/documentation/javascript/places-migration-overview for the migration guide.
+BROWSER: Logging.... {status: true, data: Object}
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: Could not create PaymentRequestAbstraction. Please verify the provided options are valid.
+BROWSER: Could not create PaymentRequestAbstraction. Please verify the provided options are valid.
+Current URL (should be checkout): http://31.97.61.59:7004/checkout
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
+BROWSER: accountInfo null
+BROWSER: apitoken 
+BROWSER: cartItems [Object]
